@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dh1w3ybfb6tkh"]
+
+[ext_resource type="Script" uid="uid://cv2pe6tb18ubo" path="res://Main.cs" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dpiwj16hvc4ff" path="res://falling_shape.tscn" id="2_0xm2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(961, 133)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(94, 645)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(95, 641.5)
+
+[node name="Node2D" type="Node2D" unique_id=2127298220]
+script = ExtResource("1_ig7tw")
+ShapeScene = ExtResource("2_0xm2m")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1109721101]
+position = Vector2(343, 240)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1055354562]
+position = Vector2(238.5, 336.5)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="LeftWall" type="CollisionShape2D" parent="StaticBody2D" unique_id=1635393145]
+position = Vector2(767, 84.5)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="RightWall" type="CollisionShape2D" parent="StaticBody2D" unique_id=617958613]
+position = Vector2(-288.5, 80.75)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="Spawnpoint" type="Node2D" parent="." unique_id=613204480]
+position = Vector2(332, 237)

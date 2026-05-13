@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.csproj.old
+*.sln.old
+bin/
+obj/
+.vs/
+.vscode/
